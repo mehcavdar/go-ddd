@@ -1,0 +1,19 @@
+{
+    "debug": true,
+    
+    "appName":"order",
+  
+    "servers": {
+      "port": ":8080",
+      "timeout": 3000
+    },
+    "context":{
+      "timeout":100
+    },
+    "mongoDb":{
+      "url":"mongodb://localhost:27017",
+      "database":"fakeDB"
+    }
+    
+  }
+  
